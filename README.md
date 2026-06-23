@@ -2,8 +2,8 @@
 
 > [!CAUTION]
 ># 警告
-> * コードはAIを活用しています。
-> * コードは精査されていません。ご自身で判断してください。
+> * コードは**AIを活用**しています。
+> * **コードは精査されていません**。ご自身で判断してください。
 > * LINEの利用規約に抵触する可能性があり、このモジュールを使用したことによる不利益について、開発者は一切の責任を負いません。
 # 謝辞
 * [LIME: Ad-killer for LINE](https://github.com/Chipppppppppp/LIME)
@@ -17,4 +17,3 @@
 # 開発ツール
 * [DexKit](https://github.com/LuckyPray/DexKit)
 * [JADX](https://github.com/skylot/jadx)
- 
